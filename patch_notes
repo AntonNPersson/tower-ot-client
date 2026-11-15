@@ -1,3 +1,100 @@
+= 0.9.9.9.28 | 2026-11-15
+# Bosses
+> Every floor boss, field boss, dungeon boss and raid boss was read through mechanic by mechanic. Broken attacks now work, and every boss fight should take about as long at its own level.
+Added an enrage timer to floor bosses: after about 2 minutes their damage climbs every 10 seconds until the fight is lost, shown on the boss bar
+Rebalanced floor boss health on Floors 4-13 so each floor's boss takes about the same time at its gate level; The Arbiter goes from 23.2M to 6M
+Rebalanced field bosses to 60% of their floor boss's health, scaled to the level you reach that floor at
+Rebalanced dungeon bosses from their floor boss's health at the dungeon's door level
+Changed the door levels of Labyrinth Isle, Gem Cathedral and the Vault of the Pirate King to 425, 650 and 800 to match their floors
+Changed the Shattered Sanctum: the door opens at level 1000 and its bosses now hit hard enough to need a tank
+Reworked floor boss mechanics so no floor boss can be stood still: Seraphim's Soul Drain has moving sanctuaries, Seraphina's Banishment chains whoever stands far away, The Arbiter sweeps, the Lord of Chaos opens a Chaos Rift, and more
+Changed the Volcanic Octopus's Countdown: step off the flashing square to dodge it
+Changed the Crucible: Searing Cleave follows the tank who holds the echo, Hrothgar brings at least 2 warriors, the Judges' wall drops once every court is held, and the echoes' big hits are lower
+Changed Morvreth's first Death Zone to wait 8 seconds, and Nyxaleth's volleys and storms now warn before they land
+Fixed several boss attacks that dealt little or no damage: Hrothgar's charge, Embermech's chain lightning, the Lord of Chaos's fire and the Malignant Djinn's cursed ground now hit as intended
+Fixed Glaciron's Frozen Mirror hitting back with his full melee instead of 20% of your hit
+Fixed Grarg One-Eye's Eye Beam firing backwards, and Hanuman's Primal Roar missing three directions
+Fixed Captain Big's Anchor Slam hitting the same player up to three times, and his Chain Vortex hitting unwarned tiles
+Fixed Officer Burns's embers still burning after their fire was gone, and Vice-Admiral Keegan's east Crossfire band hitting everywhere
+Fixed the Gem King casting every spell twice, and the Minotaur Archmage's crosses missing players
+Fixed bosses opening a retry with every spell at once after a wipe
+Fixed boss rooms not healing their boss after a wipe while someone stood outside the walls nearby
+Fixed Crucible adds paying out uniques, orbs, gems and currency like real kills
+Fixed bosses that could be taken as a summon with Convince Creature
+Fixed boss debug lines being shouted to players
+
+# Spell Gems
+> One blank gem, seven ways to cast: Delivery gems turn a spell into something that casts itself.
+Added Delivery gems: a blank gem drops; attune it in the Spell Gems window to On Hit, On Cast, On Crit, When Hit, On Kill, Autocast or Aura, and the socketed spell casts itself on that trigger instead of by hand
+Added the Ponderous gem: the spell's cooldown is twice as long and it deals 260% more damage
+Added the Fracture gem: the spell hits 4 times, each for 45% of its damage
+Added the Benediction gem: you and nearby party members are healed for part of the spell's damage, once per cast
+Added the Blood gem: the spell costs 1% of your maximum health instead of mana
+Added spell gem support for Bark Skin, Nature's Harmony and Nature's Wrath
+
+# Legendary Items
+Added four legendary lines that strengthen one kind of build: Festering (damage over time), Reaper's Edge (on-kill effects), Cadence Core (nth-hit bursts) and Bulwark Core (barrier strength)
+Added six unique legendary lines, where only your highest roll counts: Longshot (damage per tile to your target), Onslaught (damage per auto-attack, up to 3 stacks), Creeping Hex (longer hexes), Second Sip (a tonic can trigger its effects twice), Steadfast Ward (longer barriers) and Overflow (cooldown reduction above the cap becomes spell power)
+Added the Pendant of the Long Rest, a unique amulet from The Architect: a spell triggers your on-cast effects once for every 4 seconds of its cooldown
+Increased Aura Attunement to 6-7% and Harvester's Idol to 40-50%
+Changed the Legendary Transfer Scroll: a loaded scroll used on a legendary item swaps the two effects
+Fixed Tempering spending the first transfer scroll in your bags instead of the one you opened it from
+
+# Cards
+Added Full Regalia, an epic card: more damage for each different buff on you, up to 5
+Fixed Cantor's Refrain: it now really triggers all your on-cast effects
+Fixed Vendetta and Volatile Mark resetting when a hit splashed onto a second enemy
+Fixed area heal spells not triggering on-heal cards
+Changed disoriented enemies to count as impaired
+
+# Passive Tree
+Fixed the movement speed nodes (Windborne, Fleetfoot, Second Wind, Sure Footing, Windstep) granting nothing
+Fixed Last Stand and the armor nodes having no effect
+Fixed the conditional damage nodes (against bosses, low or full health targets, your own health) only applying to auto-attacks
+Fixed flat thorns doing nothing without a reflection card
+Fixed Fortune not adding to small scrap and coin payouts
+Fixed Overclock having no effect on autocasts
+Changed Emberedge's bonus to be dealt as fire damage
+Reworked Rote Learning: +20% spell damage on every 4th spell you cast
+Reworked the Warding paths so a tank no longer has to go through thorns: Ironbound, Barbed Skin and the new Stalwart each sit on their own path, and Mirrorplate's armor now scales with your max health
+Changed Brimming to +5% max mana, Duellist's Grip to cover bows and Heavy Swing to cover fist weapons
+Changed health costs (Sanguine Pact, Bloodwrought, the Blood gem) to count as hits: barriers and damage reduction shrink them, when-hit effects trigger, and they never kill you
+
+# Hunting Together
+Added Party Elite Packs: a party that hunts together draws out an elite pack only that party can fight
+Added Floor Presence: see who is climbing your floor and invite them to your party
+Added crowd-scaled respawn: the more players hunt a floor, the faster its monsters come back
+Fixed 183 monster spawns that never appeared, and monsters placed on shallow water
+Fixed bounties and Wanderer tasks not counting elite and cursed monsters; cursed monsters now count their full kill credit
+
+# Hidden in the Tower
+Added the Frost Wisp on Crystallia: a fleeing wisp that leaves a slowing frost trail, easier to corner with a friend
+Added three wayside encounters on Floors 1-13: a statue that moves when nobody is looking, something buried, and a stray lamb to drive back to its flock
+
+# Races
+Added the Races window in the Community menu: every race that pays a reward, its open spots and whether you hold one
+Added four races that pay new effects: Whispered (secret), Verdict (first 5 to beat The Arbiter), Unbroken (level 300 without dying this season) and Abyss Caller (Abyss depth 100)
+Fixed City Dweller, Arena Champion and The Trailblazer closing at 10 places instead of 20
+
+# Interface
+Changed Autoloot to be always on, with a new Loot Filter (Ctrl+X) that has Loot and Scrap tabs
+Added AutoTaunt to Quick Bot
+Added healing spells, Wild Growth and Mana Detonation to Auto Setup
+Changed Aimbot to be on by default
+Added an Outline row to the outfit window
+Added a starfield behind the passive tree, and the tree can be dragged to centre any node
+Added a gold dot on the Shop button while Season Vault points are waiting
+Changed the Season Vault to release 25% a week, everything by week 4
+Changed the Cosmetics Collection rewards at 45, 90 and 135 to three new outlines: Copper, Slate and Moss
+Removed repetitive status-bar messages from gathering, stat stones, potions and others
+Fixed container search by name never finding anything
+Fixed the Warfront HUD not updating and wiping the +N equip badges
+Fixed hotkeys staying off after some windows closed
+Fixed the top bar search box swallowing hotkeys and walking
+
+# General
+Changed The Ritual: the channelers to strike show red for everyone, cannot be pushed out of the ring, and have half the health
+
 = 0.9.9.9.27 | 2026-11-10
 # Curse Tide
 > Every 3 hours the Cursed Dimension spills into the tower, and everyone on Floor 2 and up can answer it.
