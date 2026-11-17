@@ -1,11 +1,11 @@
 {
-  "version": "0.9.9.9.28",
-  "releaseDate": "2026-11-15",
+  "version": "0.9.9.9.29",
+  "releaseDate": "2026-11-17",
   "downloadUrl": "https://github.com/AntonNPersson/tower-ot-client/releases/download/client/TowerOT.zip",
   "changeLog": [
-    "Added Delivery gems: spells that cast themselves on hit, cast, crit, kill and more",
-    "Added floor boss enrage timers and fixed broken mechanics on every boss",
-    "Added Party Elite Packs and Floor Presence for hunting together",
-    "Added ten new legendary lines and the Pendant of the Long Rest"
+    "Added support builds: Heartbound, support cards, gems and uniques",
+    "Changed promotion to level 125",
+    "Added Resonance crystals and Floor Mastery surges",
+    "Added the Build Planner window and card links in chat"
   ]
 }

@@ -1,3 +1,80 @@
+= 0.9.9.9.29 | 2026-11-17
+# Support
+> Healers and shield-givers get a build of their own: cards, gems and uniques that pay off for keeping the party alive.
+Added Heartbound, a legendary card: say heart "name" to bond a party member; every heal, barrier or buff you give them builds Devotion, more damage for them and stronger heals and barriers from you, while your heals and barriers on anyone else are halved
+Added three support cards: Kindred Spark (your heals can give the ally a barrier), Shared Burden (a barrier you give an ally gives you a share of it) and Many Voices (more damage for each different ally you supported)
+Added the Farcast gem: an area spell is cast a second time from your farthest party member within 7 tiles, at reduced strength
+Added the Communal gem: party members within 3 tiles get half of your Blade Mastery, Elemental Lock, Elemental Shield, Bark Skin or Iron Body
+Added three support uniques for any vocation: Sporewalk Treads from Tempesta (healing mushrooms sprout behind you in combat), Greaves of the Vow from Solrath (your heals and barriers no longer reach you, but are 30-40% stronger on others) and Almsgiver's Band from any monster (healing on nearby party members builds a barrier on you)
+Changed barriers you give to use your barrier strength and your Bastion, not the target's
+Changed Elemental Shield, Protective Melody, Unstable Core, Unbreakable Crystal Armor, Reactive Shield, Sacrificial Barrier and Divine Overflow to gain barrier strength and Bastion
+Changed heal-over-time ticks (Healing Spores, Echo of Unity) and Sound Wave's delayed heal to trigger "when you heal" effects
+Fixed Ward Burst dealing no damage
+Fixed Unstable Core's barrier never expiring
+Fixed Sound Wave losing a cast's damage when a second cast landed right after it
+
+# Vocations
+Changed promotion to level 125 (was 150): the Promotion Dungeon, the Promotion Book and the first spell of every promotion
+Increased Echo of Unity's healing; it now heals only your party, or your guild when you have no party
+Changed Sound Wave to heal only your party, or your guild when you have no party
+Changed Rite of the Amplified Chorus to give 15 plus 20% of your spell power (was the higher of the two)
+Increased Protective Melody's barrier by 10% of the target's max health per cast
+Fixed Resonant Boost and Protective Melody spreading to players outside your party at max resonance
+Changed Elemental Barrier's ice regeneration to 1.5% of the ally's max mana per tick, so it keeps up at high level
+
+# Floor Mastery
+Added a Floor Mastery tab to the Bestiary, with a HUD that shows your floor progress and surge timer
+Added Surges: spend 50 Gloomgild to make kills on one floor count double for 30 minutes
+Added a bonus for going back down: kills count 25% more for each floor below your highest, up to +100%
+Added a capstone: a fully mastered floor drops Gloomgild more often for you
+
+# World
+Added Resonance: a midnight shard, found while hunting on Floors 2-4, 6-10 and 12, wakes a large black crystal; pick Swarm, Hunt or Steady and it calls its floor's monsters around it, and more shards keep it awake longer
+Changed the Breach: the rift no longer splits into fractures; at 75%, 50% and 25% it jumps 8-12 tiles and the HUD shows where, and knockbacks no longer move it
+Changed Curse Tide surges: the horde waits and fights at its pocket instead of walking to the hub
+Changed Curse Tide rewards: every paid surge can now drop one of the four Curse Tide cards
+Removed the Pylon Corrupter
+Added a sliding ice puzzle hidden on Floor 2, with an outfit for whoever reaches the far side
+Changed portals: after a cursed or boss portal run ends, your kills open no new portal for 10 minutes
+
+# Dungeons and Bosses
+Added a random boss modifier to the final boss at difficulty V in Twilight Grotto, Labyrinth Isle, Gem Cathedral and the Vault of the Pirate King; the entry window shows it
+Changed boss portals: the owner's whole party can use one, and the party leader takes everyone in
+Changed the DPS meter to start on its own when you enter a boss portal
+Fixed Grarg One-Eye, Glaciron and Frosthowl not clearing their marks and cooldowns when they die
+Fixed quest monsters (Fungal Guardians, Chaos Vampires, the captains) rolling boss upgrades, cursed portals, essence and Gloomgild
+
+# Professions
+Added the Scrying Orb, a Master craft at Alchemist Magnus: choose a unique, and every unique you find has a 25% chance to be it, the 5th for sure
+Changed the Icicle Storm Rune to cost Obsidian Ore instead of the Trinket of Chaos
+Changed herbalism and fishing above skill 95 to use the same mix as 91-95; Blood Herb is rare again
+Removed the Giant Crab Pincer from fishing; the Crucible no longer takes it
+Fixed Duelists, Arcanists and other newer vocations being unable to drink the Haste Elixir
+Fixed chef meals refusing to be eaten when you are full
+
+# Interface
+Added the Build Planner window (Ctrl+Shift+L): paste a build code from the website planner to see what you have, what is missing and where to get it, or copy your own character as a code
+Added unique items, the Abyss charm and full stat totals to the website planner
+Added card links in chat: Ctrl+Alt+Left Click a card, or use "Link in chat" in its menu
+Added a hotkey for every top-menu window, changeable in Options > General Hotkeys
+Added a Target Players row to Quick Bot
+Changed Auto Setup: buffs go into a Keep Active list that recasts them when ready; Mana Shield and draining auras stay off until you turn them on
+Changed routine messages (progress, loot notices, confirmations) to the status line and Server Log, keeping the middle of the screen for what matters
+Changed stat points to show the moment you click +
+Changed the Exchange, Autocast and other lists to keep your scroll position when they update
+Fixed door and portal nameplates floating above some doors
+Fixed text running out of its box in the Skills, fishing and mining windows
+Fixed the world event panel jumping while its countdown ticked
+
+# Fair Play
+> AFK, Quick Bot, autocast and autoloot stay allowed. A client that walks and hunts for you does not.
+Removed the built-in vBot cavebot from the client
+Added !report name, what you saw: report a suspected bot to the Game Masters
+
+# General
+Changed monster corpses to decay much faster
+Fixed stat stones lowering your current health and mana when you swap bonuses
+
 = 0.9.9.9.28 | 2026-11-15
 # Bosses
 > Every floor boss, field boss, dungeon boss and raid boss was read through mechanic by mechanic. Broken attacks now work, and every boss fight should take about as long at its own level.
