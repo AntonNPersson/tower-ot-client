@@ -31,22 +31,69 @@ Changed delivered spells to charge from their trigger, and a release can count a
 Changed Gravecall ghouls to rise more often, up to 5 at once
 
 # Cards
-Added battle mage cards that reward weaving spells with auto-attacks
-Added Shapeshift: Treant, a healer form
+> 22 new cards across every family.
+Added Arcane Edge (common, rare, epic): your auto-attacks deal extra damage from your spell power
+Added Smolder (common, rare, epic): your casts can set enemies around your target burning
+Added Aftershock (common, rare): every few hits, strike your target and strike it again a moment later
+Added Rend (common, rare): every few hits, your target bleeds
+Added Coup de Grace (epic): every few hits, strike the lowest-health enemy near your target; a kill repeats it
+Added Fuse (epic): every few hits, plant a fuse that explodes harder for every hit you land on the target
+Added Exposing Strike (common, rare): critical hits hex the target to take increased damage
+Added Shatterblow (epic): part of every critical hit also strikes the enemies next to your target
+Added Hex Bolt (common, rare): your hits and casts can hex enemies, slowing them and quickening you
+Added Restless Mind (epic): your hits refund spell cooldowns
+Added Riposte (legendary): you stop auto-attacking; when you take damage you strike back with your reflected damage, up to 5 times a second
+Added Wardcaster (legendary): your spells spend part of every barrier you have given, allies included, and add it to their damage
+Added Shapeshift: Treant (legendary): a healer form with its own abilities
+Added Ripple of Mercy (epic): healing past full flows to the lowest-health ally nearby
+Added Absolution (common, rare): healing an ally can remove a harmful condition from them
+Added Thorn Ricochet (epic): your reflections also strike nearby enemies
+Added Bramble Hide (common, rare): reflect a share of your max health as damage to each attacker
+Added Hound Pact (common): summon a hound that leaps on enemies
+Added Hardy Breed (common, rare): your summons have more max health
+Added Feeding Frenzy (common, rare): your kills heal your summons
+Added Blood Tether (epic): part of the damage your summons take is dealt to you instead
 Changed Transmuter's Flask to fill from every heal you receive
 Changed Herald's Court to more damage per active summon
-Changed Riposte to strike back at most 5 times a second
 Changed Sanguine Pact to charge damaging spells only
 Fixed Autocast: Extension showing that its deck slot does nothing
 
 # Uniques
-Added Anvilheart Plate: hits you take can count toward your Nth-hit effects
-Added Elemental Resistance to uniques and completed the unique roster
+> 27 new uniques, from levelling helpers to whole build engines.
+Added Aegis of Many Wards: your barriers are 25-35% larger
+Added Alchemist's Bandolier: drink tonics 25-40% more often
+Added Anvilheart Plate from Titanforge: when an enemy hits you, 40-60% chance it counts as your hit for your Nth-hit effects
+Added Barbed Greaves: every reflect makes your reflections deal more damage, stacking up to 5 times
+Added Brewer's Almanac: tonic healing above your max health becomes a barrier, up to 25-35% of your max health
+Added Brewmaster's Pendant: your attacks and spells deal added damage equal to 5-8% of the largest heal you received in the last 4 seconds
+Added Bristleback Harness: your summons reflect 20-35% of the damage they take
+Added Broodmother's Talisman: your summons attack 25-35% faster
+Added Carrion Tally: your attacks and spells deal added damage for each of your damage over time effects on the target
+Added Changeling's Mantle: your shapeshift form never ends, at 45-55% of its strength, but its ultimate cannot be cast
+Added Executioner's Treads: critical hits make your on-crit effects stronger, stacking up to 5 times
+Added Firstblood: your first hit on each monster deals 60-100% more damage
+Added Hexwright's Hat: your hexes last longer for each other hex on the enemy
+Added Motley Crown: more damage for each different kind of damage you dealt in the last 4 seconds
+Added Nevermourn: when you kill an enemy, its harmful effects pass to the nearest enemy
+Added Overflowing Heart: healing you cannot receive is stored and erupts around you as holy damage every 3 seconds
+Added Primer's Buckler: when a card or gem empowers your next auto-attack, that swing and everything it triggers deal 10-15% more damage
+Added Quarrybane: 20-30% more damage to a monster with no other monster within 3 tiles of it
+Added Skinchanger's Fangs: your shapeshift form's abilities and stat bonuses are 15-25% stronger
+Added Thornheart Locket: your reflections can count as hits for your on-hit effects
+Added Wagered Heart: your health cannot rise above half your maximum, and you deal 25-35% more damage
+Added Wild Hunt Treads: while transformed, every kill extends your form
+Added five levelling uniques, one worn at a time: Scholar's Greaves (more experience), Drillmaster's Leggings (faster skill training), Pathfinder Boots (movement speed), Prospector's Boots (more Tower Coins) and Novice's Treads (more damage below level 500)
+Changed uniques to roll Elemental Resistance instead of a single element's resistance
+Reworked Deepcarve: your hits on a bleeding target can rupture it, dealing 75% of its bleeds' remaining damage at once
+Reworked Rotstride Greaves: every damage over time effect you apply stacks up to 20 times
+Reworked Drowned Chorus: a summon's hit can trigger all your on-hit effects at what it hit
+Changed Cantor's Refrain to every 8-10 casts
+Changed Pendant of the Long Rest to vocation spells, once per 6-8 seconds of cooldown
 Changed Nyxaleth's Cinder to 5% more fire damage per stack
 Changed Unbreakable Crystal Armor to a 15-25% barrier after 3 seconds without a hit
-Changed Primer's Buckler to 10-15%
 Changed Sundering Core to 5-7 stacks and Bloodhowler's Pelt to hold 6 enemies
 Changed Beastbinder's eruption to 75% of the summon's health
+Fixed Barrier Reactor's text: all your damage refills its barrier, not only attacks
 
 # Passive Tree
 Added a fourth Rite for every vocation
