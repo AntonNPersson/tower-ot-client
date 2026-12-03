@@ -1,3 +1,83 @@
+= 0.9.9.9.30 | 2026-12-03
+# Abyss
+> The Abyss goes deeper: clear a run, then choose where the next rift takes you.
+Added the Descent: a clear rolls your loot into a haul and opens a fork of rifts; go up to collect it all in one crate, or take a rift to the next depth with a new key
+Added rift paths: Delve, Hoard, Lair, Breach and the sea
+Added Abyss strata: deeper bands tint the screen and some monsters spawn with a boss modifier
+Added six key modifiers: Bloodless, Shattering, Draining, Deflected, Piercing and Predatory
+Changed Abyss bosses to hit for flat amounts, so your max health matters
+Changed Morvreth's Crown to drain a flat amount that grows with your level
+Fixed the HUD not showing a run's active effects
+
+# Combat and Balance
+> Full glass cannons should not survive the deepest Abyss alone. Tanks and parties should.
+Changed life and mana leech to roll only on your own attacks and spells; cards, auras and item effects never leech
+Changed area spells to roll leech once per cast, not once per enemy
+Reduced life leech gained per level and the Lifesteal gem to 1.5-3%
+Changed Sanguine Vow to 10% and 1500
+Changed area spell crits to multiply the whole hit, like single-target crits
+Changed player summons to attack on their own swing speed, and they can now crit
+Changed bosses to resist paralyze and keep up with kiting players
+Changed crowd control on other players to last half as long, followed by 6 seconds of immunity
+Fixed pet and damage-over-time crits not reaching on-crit effects; Deathblow and ghoul abilities work
+
+# Spell Gems
+> Gems are split: modification gems change a spell's shape, support gems add to it.
+Changed riders and deliveries into support gems; your gems are moved to the right socket at login
+Changed Multicast, Multiple Projectiles, Expanded Blast, Fracture and Ponderous to also work on heals and shields
+Added support gems: Malediction, Warding, Distillation and Retort
+Added the Spellblade, Gravecall, Lunge, Isolation and Restoration gems
+Changed delivered spells to charge from their trigger, and a release can count as a cast
+Changed Gravecall ghouls to rise more often, up to 5 at once
+
+# Cards
+Added battle mage cards that reward weaving spells with auto-attacks
+Added Shapeshift: Treant, a healer form
+Changed Transmuter's Flask to fill from every heal you receive
+Changed Herald's Court to more damage per active summon
+Changed Riposte to strike back at most 5 times a second
+Changed Sanguine Pact to charge damaging spells only
+Fixed Autocast: Extension showing that its deck slot does nothing
+
+# Uniques
+Added Anvilheart Plate: hits you take can count toward your Nth-hit effects
+Added Elemental Resistance to uniques and completed the unique roster
+Changed Nyxaleth's Cinder to 5% more fire damage per stack
+Changed Unbreakable Crystal Armor to a 15-25% barrier after 3 seconds without a hit
+Changed Primer's Buckler to 10-15%
+Changed Sundering Core to 5-7 stacks and Bloodhowler's Pelt to hold 6 enemies
+Changed Beastbinder's eruption to 75% of the summon's health
+
+# Passive Tree
+Added a fourth Rite for every vocation
+Changed Rite of the Long Cut, Endless Storm and Haymaker
+Removed Deep Sunder and Blood Oath; their bonus moved into their uniques
+
+# Quests and World
+Added The Unreturned, a relic questline with 11 relic spells
+Added the "New to you" daily in the Journey, replacing the bounty board
+Fixed the Journey dailies rolling the same objectives every day
+Added links between systems: S-rank Trials can give an Abyss key, Task Points buy Dungeon Charges, Journey pays Dungeon Charges
+Changed Abyss key crafting to cost coins and scrap
+Added house furniture
+Changed Exchange Wanted orders to ask for a gear tier
+Fixed blown-up walls on Floor 6 standing again after a restart
+
+# Dungeons and Raids
+Added new boss mechanics: the Archmage's Time Stop, the Patriarch's Rot Saplings, the Gem King's Prismatic Charge, the Captain's Soul Harvest ghosts and the Architect's Spatial Collapse
+
+# Vocations
+Changed Nature's Touch into the quick spam heal
+Changed the Duelist kit to fit the global cooldown
+Fixed Sound Wave at max resonance hitting weaker than the base cast
+Added new spell effects for the nature line, Resonator, Harmony Keeper, Echo Destroyer and the weaponmaster line
+
+# Interface
+Added "Hide Other Players' Effects" in Options
+Changed the talent and promotion windows: new art, role bars and portraits
+Changed the card art
+Improved every classic spell effect
+
 = 0.9.9.9.29 | 2026-11-17
 # Support
 > Healers and shield-givers get a build of their own: cards, gems and uniques that pay off for keeping the party alive.

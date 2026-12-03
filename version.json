@@ -1,13 +1,13 @@
 {
-  "version": "0.9.9.9.29",
-  "releaseDate": "2026-11-17",
+  "version": "0.9.9.9.30",
+  "releaseDate": "2026-12-03",
   "downloadUrl": "https://github.com/AntonNPersson/tower-ot-client/releases/download/client/TowerOT.zip",
   "launcherVersion": "1.2.0",
   "launcherUrl": "https://github.com/AntonNPersson/tower-of-redemption-launcher/releases/download/v1.2.0/TowerOTLauncher.1.2.0.exe",
   "changeLog": [
-    "Added support builds: Heartbound, support cards, gems and uniques",
-    "Changed promotion to level 125",
-    "Added Resonance crystals and Floor Mastery surges",
-    "Added the Build Planner window and card links in chat"
+    "Added the Abyss Descent: hauls, rift paths and deeper dives",
+    "Changed leech and sustain: only your own hits leech",
+    "Changed spell gems: modification shapes, support adds",
+    "Added The Unreturned relic questline and 11 relic spells"
   ]
 }
