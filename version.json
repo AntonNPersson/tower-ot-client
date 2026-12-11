@@ -1,13 +1,13 @@
 {
-  "version": "0.9.9.9.30",
-  "releaseDate": "2026-12-03",
+  "version": "0.9.9.9.31",
+  "releaseDate": "2026-12-11",
   "downloadUrl": "https://github.com/AntonNPersson/tower-ot-client/releases/download/client/TowerOT.zip",
   "launcherVersion": "1.2.0",
   "launcherUrl": "https://github.com/AntonNPersson/tower-of-redemption-launcher/releases/download/v1.2.0/TowerOTLauncher.1.2.0.exe",
   "changeLog": [
-    "Added the Abyss Descent: hauls, rift paths and deeper dives",
-    "Changed leech and sustain: only your own hits leech",
-    "Changed spell gems: modification shapes, support adds",
-    "Added The Unreturned relic questline and 11 relic spells"
+    "Added two endgame raids: the Shattered Sanctum and the Wreckers' Maw, three tiers and a weekly cache",
+    "Added the key guardians Hrimvale and Skarn, and two new Abyss zones",
+    "Added the Block family and three defensive legendary cards",
+    "Added a Build Planner Stats tab and an INVULNERABLE boss bar"
   ]
 }

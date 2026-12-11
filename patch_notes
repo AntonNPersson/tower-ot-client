@@ -1,3 +1,65 @@
+= 0.9.9.9.31 | 2026-12-11
+# Raids
+> Two endgame raids for a party of up to 10, each with three tiers and a weekly cache.
+Added raid doors: the Shattered Sanctum and the Wreckers' Maw run as instanced raids with three tiers: Normal, Ordeal and Torment
+Added the Wreckers' Maw's three bosses: Brannoc Blackfuse, Mother Wick and Captain Corvin Hale
+Added three build-defining uniques to the Wreckers' Maw
+Added a weekly cache for every raid tier; the Sanctum resets on Monday and the Maw on Wednesday, 10:00 UTC
+Added weekly raid races: the first clear of each tier is announced server-wide and listed in the Races window
+Added a special Abyss key to each raid's weekly cache: the Faultseal Key from the Shattered Sanctum, the Rimeseal Key from the Wreckers' Maw
+Changed the Architect and the Dissolution chain to raid mechanics and raid health
+
+# Abyss
+> Special keys open their own place, guarded by their own boss.
+Added the Frozen Mere (Rimeseal Key) and the Sundered Hollow (Faultseal Key): two generated zones for depth 75 and deeper
+Added the key guardians Hrimvale and Skarn: dodge-heavy bosses at the end of a Rimeseal or Faultseal run
+Added eight charms paid only by their key's run: four Rime charms and four earth charms
+Removed the Abyss upgrade system; the merchant no longer sells the Abyss Upgrade Tome
+Fixed the run HUD showing the wrong depth in Descent chambers
+
+# Defense
+> Defense comes from the cards and uniques you choose.
+Added the Block family: a new defensive event with 11 epic cards, gear lines and a Block Chance row in Combat Stats
+Added three legendary cards: Reckoning Wall, Wellspring Bulwark and Heartwood
+Added defensive epic cards for every family, and the on-cast defensives Mending Chant and Ward Weave
+Changed every resistance to cap at 60%
+Changed event-fed heals and barriers to trigger at most once a second
+Changed Iron Body to last 4 seconds
+Changed Block Chance to roll on jewelry too
+Added Tonic Healing as an armor stat
+
+# Passive Tree
+Added spice options on every arc, including Twin Strike
+Added physical resistance, block and mana nodes
+Changed level points to stop at level 1000
+Rebalanced six keystones
+
+# Balance
+Increased the damage of monsters, field bosses and floor bosses on floors 6-13 by 25%
+Increased Shattered Sanctum boss damage by 15%
+Reduced unique and legendary card drop rates
+Changed dungeon difficulty 5 to be the end-game tier, equal in every dungeon
+Reduced the health of the Arbiter and the Djinn Maiden
+Changed floor boss rooms to no-PvP
+
+# World
+Added The Tenth Well, a Floor 4 party quest, and the Changeling quest
+Added server events: festival plazas, themed event cards and an Events window section
+Added boss kill records: the fastest solo and group kill of every boss
+Added a rarity chip to achievements: the share of players who hold it
+Added the Might Crown for the server's first by Might; mounts and outfits count toward Might
+Changed guilds: level cap 100 and guild XP per member
+Added sudden death: a burn ends long duels and Colosseum fights
+
+# Interface
+Added an INVULNERABLE state to the boss bar, with a countdown
+Added a Stats tab to the Build Planner: your stats now against the planned build
+Added Effect Power to the Skills window, one row per family
+Added item card comparison with what you wear
+Improved the Spell Gems window: swap a gem in one click and see why a gem does not fit
+Added paced intro cards for new players
+Added a purple outline on objects you can use
+
 = 0.9.9.9.30 | 2026-12-03
 # Abyss
 > The Abyss goes deeper: clear a run, then choose where the next rift takes you.
