@@ -5,9 +5,8 @@
   "launcherVersion": "1.2.0",
   "launcherUrl": "https://github.com/AntonNPersson/tower-of-redemption-launcher/releases/download/v1.2.0/TowerOTLauncher.1.2.0.exe",
   "changeLog": [
-    "Added The Last Feast: a Floor 9 quest with a playable memory of the Candy Emperor's last feast",
-    "Added the Sugarglass Guard outfit, with effects on its helm and halberd",
-    "Added modification gems to the six spells that had none",
-    "Fixed auto-target closest skipping the nearest monsters"
+    "Much better performance in large fights, with no visual changes",
+    "Redesigned Roshamuul, Abyss portal and Races windows",
+    "Fixed the desync caused by a Nature Caller's healing mushroom"
   ]
 }

@@ -1,3 +1,29 @@
+= 0.9.9.9.33 | 2026-12-12
+# Performance
+> Big fights are much lighter on the client. Nothing was turned down: lighting, shaders and effects look the same.
+Improved performance in large fights: monster nameplates cost far less, standing still or on the move
+Improved the speed of lighting, outfit shaders and item glows
+Improved how fast monsters appear when many spawn at once
+
+# Roshamuul
+> The crossing has its own window, a channel and a toll HUD.
+Redesigned the Roshamuul window: a live rift over the Demon King's chasm, your purse as a fuel gauge, ration cover, players inside and whether the boss is alive
+Added a crossing: entering is a short channel you can cancel by moving or pressing Esc; Reduce Visual FX skips it
+Added a toll HUD on the map while inside, with this trip's kills, Gloomgilds burned and experience
+
+# Abyss
+Redesigned the Abyss portal window: the Descent as a shaft of strata lit down to your best depth, and your keys as a key chain with folders, search and sort
+
+# Races
+Redesigned the Races window: season races with the prize shown on your own character, weekly raid races as poster cards, season-end ladders as a podium
+Added each effect prize's stat bonuses to the Races window
+
+# General
+Fixed the game desyncing for everyone who could see a Nature Caller's healing mushroom
+Fixed auto-attack dropping a lone boss that stepped out of reach for a moment
+Fixed a faction kill moving reputation twice
+Removed the item comparison from item tooltips
+
 = 0.9.9.9.32 | 2026-12-12
 # The Last Feast
 > A new Floor 9 quest: relive the day the Candy Emperor's kingdom broke, and earn the armour his captain wore.
