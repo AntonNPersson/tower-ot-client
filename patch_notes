@@ -1,3 +1,19 @@
+= 0.9.9.9.32 | 2026-12-12
+# The Last Feast
+> A new Floor 9 quest: relive the day the Candy Emperor's kingdom broke, and earn the armour his captain wore.
+Added The Last Feast: Keeper Comfit on Sweetwood mends the Emperor's sugarglass feast plate from shards carried by Strawberry Soldiers
+Added a memory at the Candy Emperor's door: you walk and fight as the captain of his guard on the last day of the feast
+Added the Sugarglass Guard outfit as the quest's reward, with its helm; the halberd addon comes from killing the Candy Emperor afterwards
+Added effects to the Sugarglass Guard: a peppermint ribbon behind the helm, sugarglass shards off the halberd when you cast, and a breastplate that burns to caramel under 30% health
+
+# Spell Gems
+Added modification gems to the six spells that had none: Combo Fists, Execution Strike, Evocation, Nature's Harmony, Arcane Step and Force Pull
+
+# General
+Added Big Rot monsters to more hunting areas
+Fixed auto-target closest skipping the nearest monsters after a kill
+Improved client performance: smoother map updates and lower memory use from spell effects
+
 = 0.9.9.9.31 | 2026-12-11
 # Raids
 > Two endgame raids for a party of up to 10, each with three tiers and a weekly cache.

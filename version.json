@@ -1,13 +1,13 @@
 {
-  "version": "0.9.9.9.31",
-  "releaseDate": "2026-12-11",
+  "version": "0.9.9.9.32",
+  "releaseDate": "2026-12-12",
   "downloadUrl": "https://github.com/AntonNPersson/tower-ot-client/releases/download/client/TowerOT.zip",
   "launcherVersion": "1.2.0",
   "launcherUrl": "https://github.com/AntonNPersson/tower-of-redemption-launcher/releases/download/v1.2.0/TowerOTLauncher.1.2.0.exe",
   "changeLog": [
-    "Added two endgame raids: the Shattered Sanctum and the Wreckers' Maw, three tiers and a weekly cache",
-    "Added the key guardians Hrimvale and Skarn, and two new Abyss zones",
-    "Added the Block family and three defensive legendary cards",
-    "Added a Build Planner Stats tab and an INVULNERABLE boss bar"
+    "Added The Last Feast: a Floor 9 quest with a playable memory of the Candy Emperor's last feast",
+    "Added the Sugarglass Guard outfit, with effects on its helm and halberd",
+    "Added modification gems to the six spells that had none",
+    "Fixed auto-target closest skipping the nearest monsters"
   ]
 }
