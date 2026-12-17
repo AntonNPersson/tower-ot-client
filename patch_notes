@@ -1,3 +1,141 @@
+= 0.9.9.9.34 | 2026-12-17
+# Floor Bosses
+> Floors 2 to 13: each floor boss now fights around one mechanic you have to read, with new animations for most of them.
+Reworked Frostmaw (Floor 2): Permafrost leaves ice for 15 s that slows you while you stand on it, and below 50% her Avalanche comes as five fast rings that have to be outrun
+Reworked Embermech (Floor 3): his hammer lands where you are heading and turns a lightning cross until he pulls it out; at 50% stand beside the Grounding Hammer so two of his throws land there within 40 s, or the forge melts down
+Reworked the Malignant Djinn Maiden (Floor 4): every 24 s her Terror catches everyone she can see within 8 tiles, so hide behind a rock; rocks stop her rays, and she stands still for her Storms above 25%
+Changed the Malignant Djinn Maiden's rays and Terror to no longer bleed
+Reworked the Dune-sworn God (Floor 5): Dune Prison leaves a dune, and when the wind comes only the lee of a dune is safe from his two walls of sand; up to three dunes stand, and his Divine Wrath scatters them
+Increased the Dune-sworn God's health from 205,000 to 265,000; Nightmare and Tide-born King from 74,000 to 96,000
+Reworked Thalagon the Depths (Floor 6): your breath empties in 15 s (8 s below 50%); a bubble refills it but runs dry after 4 s of use, his ink fouls bubbles, and drowning hurts a tank as much as a caster
+Reworked the Pirate King (Floor 7): Pirate Gunners man four ship's cannons and shell a player every 6 s while a Broadside sweeps every other deck row every 8 s; kill the gunners to open up the deck
+Reworked the Deep One (Floor 8): every 10 s a tentacle surfaces on a player; Crushing Tentacles stay and slam around them, and a Grasping Tentacle drags its player in and devours half their max health after 6 s unless it is killed
+Reworked the Candy Emperor (Floor 9): he hides in his gingerbread house and sends Gingerbread Men that burst when they reach you; smash the house to drag him out dazed for 4 s, taking 50% more damage, but every man still out bursts
+Reworked Lady Seraphina (Floor 10): BEGONE throws back everyone near her and chains everyone farther, below 50% COME TO ME pulls you in before her kiss bursts, and her thralls rise as a maze you must path through without stepping next to one
+Reworked the Lord of Chaos (Floor 11): Chaos Brand rides a player for 3 s, then erupts and leaves burning ground for 30 s, and his Firewall burns that ground even in its safe column, so place your brands with care
+Reworked the Seraphim (Floor 12): Holy Smite lands on every player's tile 1.5 s after its warning, so keep moving; Divine Prison cages a player behind wards with one Magic Wall to break out through
+Increased Hrothgar's enrage timer (Floor 1) from 2:35 to 4:00
+Rebalanced floor boss melee on floors 4-13 by one rule: a swing takes about 23% of a lightly armoured character's health at the floor's entry level, rising floor by floor; most hit harder (Seraphim 3,250-3,400 is now 5,835-6,435)
+Rebalanced field boss melee to 85% of their floor boss's: softer on Floor 2, harder on most floors from 4 up
+Removed the centre-screen text from floor boss fights; the enrage warning moves to the bottom line
+Improved boss warning squares: every square now lasts exactly as long as its warning, for every boss
+
+# The Submersible
+> A new Floor 6 expedition: crew a steampunk submarine and keep its pilot alive while the deep tries to board.
+Added the Submersible: sign on with Tidewright Hesper at The Surface on Floor 6 and dive through the hatch beside her; level 275, alone or a party of up to 4
+Added boarders: sea creatures swim in through the hatches and go for Hesper at the wheel, deeper and stronger with every wave; the run ends when she falls
+Added leaking hatches: a boarded hatch floods its compartment until you stand on it for 4 s to seal it; in the water your breath runs out, and only the air pumps by the wheel give it back
+Added the salvage: boarders give their normal experience and loot, and when the run ends everyone still aboard gets bonus experience that grows with the depth reached; 90-minute cooldown, 30-minute limit
+
+# New Places
+Added the Highwood on Floor 3: a forest of giant trees with tree houses, rope ladders and walkways to hunt on, and a secret in its crown
+Added the Sunken Tomb under Floor 4: a three-level tomb with grand stairs, crypts and a burial hall
+Added the ghost procession: while someone is inside the Sunken Tomb, the dead carry their king down to his rest; light the braziers in the order the priests chant within 30 s, or the guardians rise
+Added the Barbarian Castle on Floor 1, above the three ruined towers by the Barbarian Field waypoint
+Added the Barbarian Warlord: he rides out once a day at 19:00 UTC somewhere in the castle or the field, announced 5 minutes ahead; 25% chance at his War Bear mount for everyone who fights him
+Added the Upper Burrows on Floor 1: a second rotworm level above the rotworm rooms by the waypoint, reached past the Mysterious Stranger
+Reduced Big Rots on Floor 1 to one per rotworm area
+
+# Cards
+> Four new spell damage lines for builds that cast by hand. Each comes as common, rare and epic.
+Added Spell Edge: 10/15/20% of your attack power as spell damage
+Added Casting Rhythm: each cast gives +1/1.5/3% spell damage for 6 s, stacking up to 4/6/15%
+Added Crowd Caster: +1/1.5/2% spell damage for each enemy within 2 tiles, up to 5/7.5/10%
+Added Heavy Hand: +10/15/20% damage to spells with a base cooldown of 8 s or more
+Fixed ten card lines that could not be upgraded with coins: Static Field, Arcane Edge, Guard, Iron Skin, Corpse Burst, Kindred Spark, Lifebloom, Mana Machine, Pulse Strike and Ward Spark
+Changed Overcharge Coil's bonus on every 8th autocast to add to your other autocast damage bonuses
+Fixed Card Collection failing to open for players who own almost every card, and the missing Card Scraps icon
+
+# Uniques
+Added Shieldwall Cuirass: your summons and party members within 2 tiles block with 50-70% of your block chance, and their blocks trigger your on-block effects
+Added Helm of the Hollow Legion: each block raises a ghostly Hollow Shieldbearer beside the attacker for 8 s, up to 3
+Added Plaguebearer's Locket: enemies hit by your damage auras carry the aura for 3 s and pulse it around themselves at 20-30%
+Added Lodestar Lens: every autocast aims at the enemy with the most health and marks it; each mark gives 4-6% more autocast damage, up to 10 marks
+Added Tailwind Mantle: you move 15-25% faster, even past the movement speed cap
+Added Stormwell Ring: whenever you gain mana, lightning strikes the nearest enemy within 5 tiles for 50-80% of the mana gained, at most twice a second
+
+# Passive Tree
+> Five spice options that change a rule instead of adding a percent, one per arc.
+Added Blood Price: your on-hit effects deal 15% more damage, and each one that triggers costs 1% of your max health
+Added Rot Is a Curse: your damage over time effects count as hexes
+Added Living Ward: your barriers no longer absorb damage; while one lasts, its strength is added to your max health and health, up to 30%
+Added Restless Dead: a summon that would die becomes a ghost for 4 s that cannot be hurt and deals double damage
+Added Jackpot: every 100th kill triggers your on-kill effects 10 more times
+Fixed Duellist's Grip ignoring wand auto-attacks; wands now count with swords and bows
+
+# Professions
+> Mining is a real skill now, and crafting asks for the level that gathers its ingredients.
+Added the Mining skill: it rises as you mine, widens the dial's precision core and slows its overheat; it shows under Herbalism in the Skills window
+Changed ore nodes to need a Mining level: iron 10, sapphire 21, ruby 41, diamond 61, obsidian 81
+Changed recipes to need the profession level that gathers their rarest ingredient; the crafting window shows what a locked recipe needs
+Added mining furniture at Cyndrilth's: Dwarven Miner Statue (+1% Attack Power and Spell Power), Ore Wagon (+1.5% Critical Hit Chance, +5% Critical Hit Damage) and Smelting Crucible (+2% Attack Speed, +2% Cooldown Reduction), for the house owner while set up
+Added lost recipes: seven recipes nobody sells, each learned from a recipe scroll hidden somewhere in the tower
+
+# Dungeons and Quests
+Added a difficulty ladder to boss portals: pick I to X, clear one to unlock the next on that floor; each step raises the boss's damage, health and unique and card chances, up to 4.5x loot at X
+Changed the Voyage to the Forsaken Isle, the Mushroom Caves, the Coral Sanctum and the Blackboard into instances: every group gets its own copy
+Added extra copies when content fills up: dungeons, quest instances, the Arena, the Battle Ship, cursed portals and the Training Area; the Abyss now holds 300 runs at once (was 99)
+Added the tide to the Coral Sanctum: the sea floods it a section a minute from the entrance and the Tidewarden's hall is under water; breathe at the air vents
+Reworked the Tidewarden's shell: he stops moving and his plates close over him; hits bounce back until they open, except damage over time
+Increased the Tidewarden's spell damage (Tidal Wave 2,800-3,400) and health from 65,000 to 130,000
+Reworked the Gem King: his Crystal Shatter and prison leave Gem Crystals standing, his Prismatic Rays fire from every crystal, and his Prismatic Charge shatters the crystals inside it
+Increased the Gem King's and the Minotaur Archmage's damage by 50%, and the Gem King's health from 595,000 to 1,000,000
+Rebalanced dungeon bosses: the Rotten Treeling Elder and the Fungal King cast 20% softer; the Tidewarden, Forsaken Captain, Creeping Horror and Gem King 20% harder
+Changed the Blackboard: one arrow that reaches you ends the challenge, with no damage and no cooldown, so you can try again at once
+Added the level a dungeon's Difficulty V needs (Level 800) to its button in the door window
+Added a moving sea under the Battle Ship: the two ships sail
+Fixed the Creeping Horror's kill not leading to the reward chest
+Fixed the Twilight Grotto's two bosses casting into each other's fight, and Nature's Wrath warning a square when it hits a plus
+Fixed the Tenth Well missing floor, its second wheel and a spring basin
+Fixed a logout inside a dungeon or quest letting another group into your copy; your copy is held for the one-minute grace
+Fixed leaving the Arena or the Battle Ship by timeout or waypoint leaving the run's monsters behind
+Fixed a logout inside a cursed portal run leaving its monsters in the arena
+Fixed a player who died in a boss portal keeping its bonus loot
+Fixed the Fungal King's poison dealing no damage
+Fixed card drops in the door window showing "Random Card" instead of the card
+
+# Autocast
+Fixed rotations that never cast their lower spells because a custom spell above them (such as Arcanic Dynamite) looked always ready: the autocast now reads every custom spell's cooldown
+Fixed spells sent too early during a longer group cooldown and refused
+Changed new characters to start with autocast switched on
+
+# New Players
+Added a starter keep card for the Loot Filter: it keeps your vocation's weapons and every armor, shield and jewelry piece; the Loot Filter step now comes after your first kills
+Changed the Mysterious Stranger to hand out the Health Battery card; First Blood pays the Infernal Dagger
+Changed the Activity Tracker to open by itself when you take your first hunt task
+Changed the Journey: Hands Free comes right after your first Stat Stones, the tree stage unlocks at level 20, Essence Seeker and Break the Dimension move to Floor 2, and Hold the Line is optional
+Added "Turn tips off" to intro cards, and a Hide Intro Cards row in Quick Settings
+
+# World and Graphics
+Added a deeper view: see up to 5 floors down from any floor, fading with depth; Options, Floors Below (2-5) draws fewer
+Added skylight: tiles under a roof or in a cave get cave light that fades over about two tiles at cave mouths and doorways; towns and houses stay bright
+Changed floor tints so every floor has its own hue
+Fixed boss warning squares hidden under carpets and floor clutter
+Fixed a footprint flashing on you in every fight, which also kept some outfit effects from calming down in combat
+
+# Interface
+Redesigned the Quest Log as The Climb: quests hang off the floor they belong to, missions show as a trail, with search, pins and hiding; a finished mission shows at once
+Improved docked windows: the line between two is a splitter that grows one and shrinks the next, double-click fits a window to its contents, and a full panel no longer closes windows
+Fixed resizing a docked bag collapsing the window under it
+Changed item links (Ctrl+Alt+Click): the server makes them, with the real name and the item's full text, and they cannot be faked
+Fixed hovering an item link posted by a staff member
+Fixed a chosen logout logging straight back in when Auto reconnect is on
+Changed Block to leave the Effect Power rows; the Block Chance row's tooltip shows your Block Twice chance
+
+# General
+Changed stat stone drops: basic stones drop at 1% on every floor, and higher floors drop better stones instead of more basics (advanced up to 0.75%, master 0.5% on floors 12-13)
+Changed training weapons to give their +50% while anywhere in your inventory; store price 50 -> 200 points, Cyndrilth's recipe 500 -> 5,000 Iron Ore
+Increased Drillmaster's Leggings to 20-30 (was 15-25)
+Changed the Golden Rabbit: every hit pays its share of the coins, and after 5 minutes it stands still to open a portal and escapes
+Changed midnight shards to about one per 67 minutes of active hunting (was 60), always by 110; cursed dimension monsters now drop them at the old rate
+Removed portals from monsters of a woken crystal
+Changed unique charms to their two fixed stats and their effect; they no longer roll extra stat lines
+Fixed Health and Mana from stat points not rising with a level-up until you relogged
+Fixed climbers who beat a floor boss not arriving on the next floor; affected characters get its waypoint at login
+Fixed running across air pockets giving no air
+Fixed summons staying on the shore when you sail; they follow you onto the sea
+Fixed achievements that reward a shader not granting it, and the Percht Sleigh mounts' stat bonuses
+
 = 0.9.9.9.33 | 2026-12-12
 # Performance
 > Big fights are much lighter on the client. Nothing was turned down: lighting, shaders and effects look the same.
