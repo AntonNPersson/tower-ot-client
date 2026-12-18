@@ -1,12 +1,13 @@
 {
-  "version": "0.9.9.9.34",
-  "releaseDate": "2026-12-17",
+  "version": "0.9.9.9.35",
+  "releaseDate": "2026-12-18",
   "downloadUrl": "https://github.com/AntonNPersson/tower-ot-client/releases/download/client/TowerOT.zip",
   "launcherVersion": "1.2.0",
   "launcherUrl": "https://github.com/AntonNPersson/tower-of-redemption-launcher/releases/download/v1.2.0/TowerOTLauncher.1.2.0.exe",
   "changeLog": [
-    "Much better performance in large fights, with no visual changes",
-    "Redesigned Roshamuul, Abyss portal and Races windows",
-    "Fixed the desync caused by a Nature Caller's healing mushroom"
+    "Floor bosses 5 to 13 reworked after live testing",
+    "The Golden Chicken: catch the thief in Haven for 300 Tower Coins",
+    "Half-price card crafting and cheaper passive tree respecs",
+    "Stunned monsters stop attacking"
   ]
 }

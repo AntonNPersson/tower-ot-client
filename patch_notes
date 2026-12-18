@@ -1,3 +1,34 @@
+= 0.9.9.9.35 | 2026-12-18
+# Floor Bosses
+> We fought every floor boss on the live server and reworked the ones that played badly. Every warning now gives you time to react.
+Reworked the Dune-sworn God (Floor 5): he always casts Dune Prison twice between storms and the storm waits for both, so every storm meets the two dunes you placed; his Divine Wrath only scatters a dune that has stood for 4 s
+Fixed the Dune-sworn God's dunes vanishing in the middle of the fight
+Changed the Pirate King's gunners (Floor 7) to man random cannons instead of always the same two
+Reworked the Deep One (Floor 8): Crushing Tentacles surface at random spots with 5x5 slams and 8,000 health; the Grasping Tentacle rises on a warned tile beside you with 1,000 health and holds you for 4 s
+Reworked the Candy Emperor (Floor 9): only his own Gingerbread Men can break his house, so lead them to it; outside he swings a three-hit Cane Combo and throws a Dough Barrage whose raw dough rises as another man unless you stand on it
+Reworked Lady Seraphina (Floor 10): she sends fans of thralls that walk straight lines with their next step marked; one that walks into you charms you for 2 s, and below 50% they bounce off the walls
+Reworked the Lord of Chaos (Floor 11): his Firewall never stops, each wall with a new safe column; below 50% the walls take turns coming down and up the room instead of the teleport
+Reworked the Seraphim (Floor 12): Dawnspear, Wings of Judgment and Sunburst, one at a time; her Halo makes her invulnerable until you bait her charge into it, which breaks her for 6 s; at 50% stars fall and the edge of the room burns for good
+Reworked the Arbiter (Floor 13): his Sentences name a player and show only them where to stand in green, far away, beside him or at an altar; miss it and lose 60% of your max health. He also turns his Execution Wheel and calls Death's Judgment
+Added a VULNERABLE state to the boss bar: it turns gold and counts down while a boss takes extra damage
+Fixed stunned monsters still attacking and casting; a stun now stops them like it stops a player
+
+# Haven
+Added the Golden Chicken: every hour or so a golden thief runs through the plaza west of the Haven waypoint (Floor 5) for 3 minutes, dropping coins and laying eggs that hatch into decoys; catch the real one for 300 Tower Coins
+
+# Cards and Passive Tree
+Added category and family filters to the Card Collection, and a Hide unusable checkbox for cards that do nothing for your character right now
+Reduced card crafting prices by half, and card upgrades with them
+Reduced the passive tree respec price: it doubles from 25 up to 400 Tower Coins and stops there (was up to 1,600)
+Rebalanced Boots of Momentum: 0.12% damage per 10 speed (was 0.08%), now scaled by its card slot; Windborne's extra damage taken lowered from 25% to 15%
+Fixed Heartwood's rings running out while you are being healed; every heal renews them and a level-up keeps them
+Fixed percent bonuses from cards, gear and the tree not updating when you level up
+
+# General
+Fixed monsters outside the tower near Orrin's crossing freezing, vanishing or not dying on screen
+Fixed the Sunken Tomb leaving earlier stations' braziers lit after a failed procession
+Changed floor ambience to stay off in the cursed and boss portal arenas
+
 = 0.9.9.9.34 | 2026-12-17
 # Floor Bosses
 > Floors 2 to 13: each floor boss now fights around one mechanic you have to read, with new animations for most of them.
