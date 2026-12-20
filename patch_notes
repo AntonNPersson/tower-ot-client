@@ -1,3 +1,54 @@
+= 0.9.9.9.36 | 2026-12-20
+# Floor 6: The Well of the Warden
+> Beneath the drowned temple, something is chained to the Warden.
+Added the Glass Halls: glass tunnels across the Floor 6 seabed, leading north to the sunken temple and the Well of the Warden
+Added The Glass Halls waypoint on the Central Dome's compass rose
+Added the Unmoored, an open ritual boss at the bottom of the Well: feed the altar 100 Kelp Effigies (dropped by Floor 6 hunters) to call it, and stop the Drowned Thalassans from cracking the Warden; the Warden's health shows under the boss bar
+Added the Unmoored's loot: the Shark Tooth, Drowned Coin, Pearl and Anchor charms, the Warden's Orb and the Tideseal Key
+Added the Drowned Reach, an Abyss map opened by the Tideseal Key and guarded by Fathom
+
+# Floor Bosses
+> Every floor boss room is now your own.
+Changed every floor boss room into a private copy: enter alone or with a party of up to 4, and no other group shares your fight
+Changed dying to a floor boss: no death penalty, you wake at the door and can rejoin your party's fight
+Reworked the Arbiter (Floor 13): he shouts EXILE, CONFESS or PENANCE and burns every tile the sentence does not spare; sentences nobody is hit by fill his Scales, and full Scales mean a MISTRIAL, 6 s on his knees taking 50% more damage
+Reworked the Deep One's arms (Floor 8): up to 4 crushers whip at you, each with its own tell, and the Grasping Tentacle reels you in toward one; cut it free first
+Changed the Candy Emperor's Cane Combo (Floor 9) to a bigger spin, cone and ring
+Changed the Lord of Chaos (Floor 11): the Firewall comes twice as fast, two walls overlap below 50%, and his scar is a fire field on the floor
+Changed the Seraphim (Floor 12): her sanctified ground is a visible energy field, and at 50% her star storm begins
+Changed the Seraphim's and Candy Emperor's warnings to come faster
+Removed random unwarned spell hits from all floor bosses; their melee carries the damage instead, lowered on floors 5-13
+
+# Hunting
+Increased the danger of normal monsters from Floor 2 up, rising floor by floor; Floor 1 is unchanged
+Added a hard spot to most floors: Primal Golems, Corrosive Abominations, the Dune-sworn, Massive Water Spirits, Battle Ships, Volcanic Mushrooms, Devils, Pirate Ships and Marine Vessels hit harder, have more health and give 15% more experience
+
+# Cards
+Added Scar Tissue (legendary): in combat, half of every heal you receive becomes a barrier, up to 35% of your max health
+Added Blood Mirror (legendary): your auto attacks cost 0.5% of your current health and strike back for 30% of the hit, up to 3 times a second
+Added Shadow Self (legendary): a black copy of you recasts your attack spells for 25% of their damage
+Added Mimic (epic): copies the card to its left at 60% and tells you what it copies
+Added five gimmick cards: Golden Ticket (Zephys the Ancient pays 2000 Tower Coins), Fool's Gold, Piggy Bank, Card Sharp (+15% card drop chance) and Pinata
+Added card art for Spell Edge, Heavy Hand, Casting Rhythm and Crowd Caster
+Buffed Bound Revenant: swings for 180% (was 90%) and reaps every 3 s (was 5 s)
+
+# Abyss
+Changed key guardian set pieces: a storm hides everything outside the field you must stay in
+Changed Nyxaleth's and Hrimvale's set pieces to a slower beat you can react to, and Fathom's Maelstrom adds bursts to dodge
+
+# Items
+Fixed the Orb of Exalt multiplying an upgraded item's armor every time it was used
+Fixed the Legendary Transfer Scroll carrying a two-handed weapon's doubled roll onto other slots
+Fixed unique legs and boots using body armor values
+Removed old hidden bonuses from 21 unique items (absorbs, skills, spell power) that were never on their stat lines
+
+# General
+Added gulls, bats, fish schools and cloud shadows passing over some floors
+Added the clickable outline to the Elder's Hollow (Floor 3) for the Ascendant's Elixir recipe
+Fixed red danger tiles hiding under green safe tiles
+Fixed warning tiles missing on ground that scrolls into view after the warning starts
+Fixed client errors when a window or cooldown closed mid-timer
+
 = 0.9.9.9.35 | 2026-12-18
 # Floor Bosses
 > We fought every floor boss on the live server and reworked the ones that played badly. Every warning now gives you time to react.

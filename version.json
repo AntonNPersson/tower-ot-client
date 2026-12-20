@@ -1,13 +1,13 @@
 {
-  "version": "0.9.9.9.35",
-  "releaseDate": "2026-12-18",
+  "version": "0.9.9.9.36",
+  "releaseDate": "2026-12-20",
   "downloadUrl": "https://github.com/AntonNPersson/tower-ot-client/releases/download/client/TowerOT.zip",
   "launcherVersion": "1.2.0",
   "launcherUrl": "https://github.com/AntonNPersson/tower-of-redemption-launcher/releases/download/v1.2.0/TowerOTLauncher.1.2.0.exe",
   "changeLog": [
-    "Floor bosses 5 to 13 reworked after live testing",
-    "The Golden Chicken: catch the thief in Haven for 300 Tower Coins",
-    "Half-price card crafting and cheaper passive tree respecs",
-    "Stunned monsters stop attacking"
+    "Floor 6: the Glass Halls, the Well of the Warden and the Unmoored",
+    "Private floor boss rooms for up to 4 players",
+    "New cards: Scar Tissue, Blood Mirror, Shadow Self, Mimic",
+    "Normal monsters get harder floor by floor, with a hard spot per floor"
   ]
 }
