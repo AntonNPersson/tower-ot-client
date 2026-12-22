@@ -1,13 +1,13 @@
 {
-  "version": "0.9.9.9.36",
-  "releaseDate": "2026-12-20",
+  "version": "0.9.9.9.37",
+  "releaseDate": "2026-12-22",
   "downloadUrl": "https://github.com/AntonNPersson/tower-ot-client/releases/download/client/TowerOT.zip",
   "launcherVersion": "1.2.0",
   "launcherUrl": "https://github.com/AntonNPersson/tower-of-redemption-launcher/releases/download/v1.2.0/TowerOTLauncher.1.2.0.exe",
   "changeLog": [
-    "Floor 6: the Glass Halls, the Well of the Warden and the Unmoored",
-    "Private floor boss rooms for up to 4 players",
-    "New cards: Scar Tissue, Blood Mirror, Shadow Self, Mimic",
-    "Normal monsters get harder floor by floor, with a hard spot per floor"
+    "The Keysmith: excise, attune, fuse, lure and brand your Abyss keys",
+    "Six creatures of the deep Abyss, each with a ship of its own",
+    "Feats, Deeds and twelve Laws that each bend one limit",
+    "Community builds in the redesigned Build Planner"
   ]
 }

@@ -1,3 +1,61 @@
+= 0.9.9.9.37 | 2026-12-22
+# The Abyss: The Keysmith
+> A key is now something you build. Every verb below works in the Abyss Portal window.
+Added Abyss Mastery: every enemy killed in an Abyss run climbs a ladder that unlocks five ways to work a key (Feats, Mastery, The Abyss)
+Added Excise (300 kills): click the X beside a modifier to cut it from the key
+Added Attune (1,500 kills): Corrupt with the kind of negative you pick, stronger monsters or a weaker you
+Added Fuse (4,000 kills): three keys of one tier become one of the next, and you choose which modifiers it keeps
+Added Lure (8,000 kills): name a monster and 35% of the run becomes it; tough ones fill the cache with more loot, small ones with less
+Added Brand (15,000 kills): one last gamble that seals the key as Inverted, Deepened, Marked or unchanged
+Added Resonances: hidden pairs of negatives that change the run and pay as three; the first player to clear one discovers it for the whole server
+Added four mythic modifiers: Pristine (Excise is free), Twice-Forged (Brand rolls twice, you keep one), Resonant (Attune completes a Resonance when it can) and Overcharged (the key holds 8 modifiers)
+Changed negative modifiers to fill the Abyss Cache too: +10% loot each
+
+# The Abyss: Its Own Monsters
+> From depth 25 every stratum has creatures of its own, each with a ship of its own on the sea.
+Added the Sand Ruptor (depth 25+): runs to you and bursts; kill it first and it never does
+Added the Dune Broodmother (depth 25+): lays Swarmlings while she fights
+Added the Cinder Crawler (depth 50+): the ground it walks on burns
+Added the Magma Splitter (depth 50+): dies into two
+Added the Reef Crusher (depth 75+): slams the ground around itself
+Added the Undertow Caller (depth 75+): drags you toward it
+Added seven ships for sea runs: Fire Skiff, Mothership, Oil Barge, Fireship, Burning Raft, Ironclad and Whirlpool Tender
+Changed ordinary Abyss monsters: they no longer carry random boss modifiers
+
+# Feats and Deeds
+> One window for everything you have done, and a new reason to do it.
+Added the Feats window: Deeds, Mastery, Milestones, Achievements, Cosmetics and Reputation in one place, with your closest rewards on the first tab
+Added Deed points, earned from milestones, achievements, cosmetics, Floor Mastery and faction ranks, and never lost
+Added 60 Deeds on a new band around the Passive Tree: small increases bought with Deed points, up to 30 at once
+Added twelve Laws, each bending one limit of the game: a third support gem, a second keystone, a card worn twice, two uniques in one slot group, gems on a custom spell and more; hold up to two, the first at 30 Deed points earned and the second at 45
+Added three Journey steps that introduce Feats and Deeds
+
+# Build Planner
+Redesigned the Build Planner in the game and on the website, with saved builds, Where to Get It and a full Stats tab
+Added the Community tab: share a build from level 100, give others a thumbs up and load them into your planner; the website's guides are there as starter builds
+
+# Summons
+Improved summons: they pick their own targets near you, follow you through teleports and waypoints, and walk through players and other summons
+Changed summons to walk with you in towns and houses, where they do not fight
+
+# Quests
+Added the swarm's adaptation to the Creeping Canopy: it counts how you kill, and the next stretch of the trail evolves against it
+Added the Supply Galleon to the Voyage: sink it before it docks, or the fortress is resupplied and the Forsaken Captain learns Powder Kegs
+
+# Cosmetics
+Rebalanced cosmetic bonuses: twelve stats instead of nine (Max Health, Max Mana and Gloomgild Chance are new), and a large collection stacks less Critical Hit Damage and Damage Reduction
+
+# Interface
+Redesigned Custom Spells, Shipyard, Leaderboard, Guild, Bestiary, Tower Store, Trials and many smaller windows in one style, with new painted art
+Changed Daily Rewards and Boost to one Journey tab, Daily
+Changed every Tower Store text to be shorter and to say first whether a cosmetic is kept when the season ends
+Changed custom spell levels to show as 0 to 3; nothing about the spells changed
+
+# Fixes
+Fixed Lior's Rebuke, Lior's Heartwood and Lior's Refrain: the slam, the roots and the heal never did anything
+Fixed the weekly Delver and daily Into a Dungeon objectives counting each dungeon only the first time you ever entered it
+Fixed hunt task actions working without the Task Stone or The Wanderer nearby
+
 = 0.9.9.9.36 | 2026-12-20
 # Floor 6: The Well of the Warden
 > Beneath the drowned temple, something is chained to the Warden.
