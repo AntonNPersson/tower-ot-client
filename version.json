@@ -1,13 +1,13 @@
 {
-  "version": "0.9.9.9.37",
+  "version": "0.9.9.9.38",
   "releaseDate": "2026-12-22",
   "downloadUrl": "https://github.com/AntonNPersson/tower-ot-client/releases/download/client/TowerOT.zip",
   "launcherVersion": "1.2.0",
   "launcherUrl": "https://github.com/AntonNPersson/tower-of-redemption-launcher/releases/download/v1.2.0/TowerOTLauncher.1.2.0.exe",
   "changeLog": [
-    "The Keysmith: excise, attune, fuse, lure and brand your Abyss keys",
-    "Six creatures of the deep Abyss, each with a ship of its own",
-    "Feats, Deeds and twelve Laws that each bend one limit",
-    "Community builds in the redesigned Build Planner"
+    "A Feats button on fourteen windows",
+    "Everything you finish on a floor counts toward its Mastery",
+    "Deeds and Laws in both Build Planners",
+    "Currency tooltips say where each one comes from"
   ]
 }

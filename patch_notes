@@ -1,3 +1,22 @@
+= 0.9.9.9.38 | 2026-12-22
+# Feats
+> Your other windows know about your feats now, and everything on a floor counts toward mastering it.
+Added a Feats button to the title bar of fourteen windows, such as Stats, Passive Tree, Teleport, Quest Log, Trials and the Abyss Portal: hover it to see how far you are, click it to open that tab
+Added Floor Mastery progress for everything you finish on a floor once: its guardian, travel points, hunt first clears, quests and lost climbers pay 5,000 between them
+Changed Floor Mastery stacks to need 600 / 3,600 / 9,600 / 18,000 / 30,000 progress, so a floor takes about as long as before; stacks you hold are kept
+Added what each currency comes from and is used in to its tooltip in the Skills window
+Added the wiki article Feats Connections, and pictures for the achievements Secret Ingredient and The Lost Cookbook
+
+# Build Planner
+> In the game and on the website.
+Added Deeds and Laws to a build: up to 30 Deeds and two Laws, and a planned Law lifts its limit in the plan
+Added the names of a build's keystones, Laws, Rites and spice picks beside the tree
+Added a frame of their own and twelve symbols for the Laws in the Passive Tree
+
+# Fixes
+Fixed the Zeal tracker staying away for good once closed; it returns when you buy Zeal again
+Fixed the website's planner treating Deeds as ordinary tree nodes
+
 = 0.9.9.9.37 | 2026-12-22
 # The Abyss: The Keysmith
 > A key is now something you build. Every verb below works in the Abyss Portal window.
