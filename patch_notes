@@ -1,3 +1,77 @@
+= 0.9.9.9.39 | 2026-12-24
+# Floor 11: Axtralux
+> The Lord of Chaos tore pieces off the other floors, and they fill the dark between the rooms now.
+Added seventeen torn pieces between the rooms: every room has a wall broken open, and you can walk the whole floor
+Added four monsters to hunt there, each with a hunt task: Chaos Cyclops, Chaos Djinn, Chaos Ape and Chaos Pirate
+Added three travel points: The Torn Fort, The Torn Plaza and The Torn Volcano
+Added Threadbare, the floor's field boss: about every 20 minutes a chunk of another floor crashes in with him on it and stays 10 minutes
+Added The Long Thread, his ring: your critical hits leave needles in enemies, and every 5 seconds they fly back to you and critically hit everything in their way
+Added Bleed Out, his legendary card: your damage over time ticks up to 150% faster the lower the enemy's health
+Added Out of Place, a quest nobody hands out: eight rooms hold one thing that belongs on another floor
+
+# Floor 12: The Scales of Seraphim
+> North of Divinael's shrine, a kneeling judge holds a balance over the clouds. It judges the floor every hour.
+Added the Scales: every Angel or Devil killed on the floor weighs for the other side, and at every full hour the heavier side takes them
+Added the angels' hour: Angels stand thick on all eight hanging decks
+Added the devils' hour: the four outer decks break loose, and the Devil's Advocate takes the middle of the beam
+Added The Black Cap, his very rare helmet: your death damage always critically hits enemies below 40-60% health
+
+# Floor 8: The Narrows and the Stillhouse
+> A long quest behind the south mountain of Navalis. A minimap pin shows the way in.
+Added the Narrows: a sea maze where the current carries your boat from pool to pool, and water wheels turn it around
+Added the Stillhouse: pick one of three waters, carry it home, brew it and face Gullet
+Added three tonic flasks, one per water: after each drink of an enhanced tonic you are 3% faster, take 3% less damage or gain 10% critical hit damage for 4 seconds
+Changed tonic enhancers to tiers: a Tonic Enhancer makes a tonic rare, a flask on top makes it epic
+
+# Pick Your Element
+Changed Emberbrand to Weapon Brand: your auto-attacks and the effects they trigger deal the element you pick, fire, ice or death; if you had Emberbrand, you have Weapon Brand on fire
+Added Spell Brand to the Passive Tree: the same for your spells
+Changed Nyxaleth's Cinder: every fire hit stacks it, spells and cards too, and burns take its bonus; physical auto-attacks no longer stack it
+Changed Verdant Bolt to deal earth damage; four Floor 5 monsters that were immune to earth now resist half of it
+Fixed Multi Hit: the extra targets take the same element as the swing
+Fixed Flamebound Strikes turning your whole swing into fire; it adds 35% extra fire damage, as its text says
+Fixed Temporal Barrage missing spell damage bonuses, spell gems and leech
+Fixed Ignite Proliferation's burn not counting as yours for kills and damage over time bonuses
+Fixed Rotstride Greaves skipping your earth hits
+Fixed Deepcarve's Rupture critting twice with Arcane Conduit
+
+# Orbs and the Exchange
+Added the Orb of Genesis, the rarest orb in the tower: it makes an exact copy of a piece of gear, and the copy can never be changed
+Added Copies to the Exchange: sell copies of an item you keep wearing to players who bring an Orb of Genesis
+Added kept lines to the Orb of Exalt: tick the stat lines you like and reroll the rest, for 5 orbs per kept line
+Fixed worn gear being refused by the Exchange
+
+# Season Pass and Journey
+Changed the Climbers Pass to the Season Pass: its own tab with 30 levels, climbed with daily and weekly objectives; points count before you own the pass
+Added its season rewards: the title Stormbound, the Ether Badger, the Crystal Warden outfit and the Stormglass Wings
+Removed the doubled login rewards of the old pass; their value is in the levels
+Rebalanced daily and weekly objectives: they pay by how long they take, and several ask for fewer kills
+Reduced the Master Upgrade Tokens from Vaelis's daily hunt, the Pathfinder and New to You
+Fixed the Boss Hunter and Raider milestones and the Boss Breakers guild contract skipping most bosses; the same boss counts once every 10 minutes
+
+# Sailing
+Added a perk for each of the nine ship parts at tier 5, each bending one rule at sea
+Added 100 Sailing Currency plus the depth for every cleared Abyss sea chamber
+Changed ship part tiers 4 and 5 to cost 1,000 and 3,000 Sailing Currency (were 400 and 600), payable in instalments
+Fixed Spiked Hull and Ghost Sails doing nothing, and Smuggler's Hull, the Kraken's Maw and the Drowned Saint not doing what they say
+Fixed about one in five sea rifts never opening
+
+# Tower Store
+Added the Astral Sovereign and Lord of Death outfits, with a Frost and a Crimson recolor for their owners
+Added four Seasonal Wings: Astral Seraph, Briarheart, Sunforge and Nightbloom
+Added Name Change and Sex Change
+Added the Founders Pack, on sale only for the first 14 days of Season 1
+Changed the Season Vault: old points unlock over four weeks, from 10% at the start, with nothing extra on launch day
+
+# General
+Added new payouts to small achievements and milestones, such as Dungeon Charges, a free tree respec and cheaper deck slots; a mastered floor pays 25% more Task Points
+Changed quest rewards: with full bags they go to your depot, then your inbox, never on the ground
+Changed Onyx Outline to Rainbow Outline
+Improved windows, message boxes and tooltips on smaller screens
+Fixed house furniture such as the Home Anvil and Training Statue disappearing after a server restart
+Fixed a client crash on long teleports
+Fixed minimap pins staying away after a client crash
+
 = 0.9.9.9.38 | 2026-12-22
 # Feats
 > Your other windows know about your feats now, and everything on a floor counts toward mastering it.
