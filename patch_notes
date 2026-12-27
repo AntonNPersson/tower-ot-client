@@ -1,3 +1,175 @@
+= 0.9.9.9.40 | 2026-12-27
+# The Abyss: The Chain and Nadir
+> Hang your keys in an order and fall through them in one trip. Something holds the other end of the chain.
+Added the Chain: every key you hang in the Abyss Portal is one chamber, used from the top down, and each key leaves one of its modifiers for the chambers after it
+Added room for more keys with Abyss Mastery: two keys at 300 kills, three at 1,500, four at 4,000 and five at 8,000
+Added a new Abyss Portal window: the whole shaft with your trip marked, a layer for every key you hung, and a line showing how far each modifier reaches
+Added one click or a drag to hang, swap, reorder and take off keys
+Added the fall: you drop down your chain through the strata while the next chamber is built; any click skips it
+Added a run plate at the top of the screen: depth, place, time, enemies left, your haul, the chain and the active Resonances
+Added arrows at the edge of the screen that point to the last five enemies of a chamber
+Added Nadir, the hardest boss of the Abyss: clear the maps of the Rimeseal, Faultseal, Tideseal, Riftseal and Goldseal Key one after another without going up, and one more rift opens
+Added his fight: alone, one try, on a platform hung from five chains that break in the order you used your keys; each break drops you into that guardian's map
+Added his pay: 1 Ascendant Orb and 3 Orbs of Corruption for every win, 2 and 5 when all five maps were cleared at depth 150 or deeper
+Added his three uniques, 10% each per win: The Plumb Line (your effects with a chance to trigger no longer roll, they trigger every so many times), Further (your effects that stack or build up to a limit go 40-60% past it) and The Last Link (you count as one of your own party members)
+Added the Bottomless Flask from your first win over Nadir: your tonic keeps every Tier 3 vial you pour into it, and two work at once
+
+# The Abyss: Deeper
+> Two new strata, two new special keys with a guardian each, and something new for your tonics.
+Added The Unlit Deep (depth 100-149): dark caves with amber veins, a death boss and two monsters of its own, the Marrow Lancer and the Gloom Herald
+Added The Confluence (depth 150+): two strata at once, the ground of one, the monsters of both and a boss of either; the pair changes with every depth
+Added the Riftseal Key, dropped by Ysgrath: it opens the Broken Shelf, stone roads over a sea of clouds, where Talus breaks the floor he lands on
+Added four energy charms, one in every Riftseal cache: Thunderstone, Magnetite, Storm Coil and Stormhide
+Added the Goldseal Key, dropped by the last boss of a Difficulty 5 dungeon (2% per player): it opens the Buried Hoard, where the dragon Gilt lies on his gold
+Added four fire charms, one in every Goldseal cache: Tinder, Ember, Bellows and Pyre
+Added a choice of charm in deep special key runs: the cache shows 2 of the key's charms from depth 100, 3 from depth 125 and all 4 from depth 150, and you keep one
+Added the Charm of Decay, a fifth Vault charm: your damage over time deals 40-60% more damage
+Added fifteen Resonances to discover, 19 in all; three of them need four curses at once
+Added 31 tonic vials, Tier 3 of your tonics: from depth 75 a cleared chamber can add one to your haul, 2% at depth 75 and up to 25% at depth 375; vials can be traded
+Added an Abyss tab to the Races window: two races for each of the five key guardians, his map and his map at depth 150 or deeper, for the first 5 players
+Added ten Abyss achievements, among them Five Seals, Deep Seals and Cause and Effect
+Added Energy as a fourth element for Weapon Brand and Spell Brand
+Reduced meteors and burning ground: they use the depth of your own run and grow slower with it; a meteor at depth 96 hits for 46,000 (was 121,000)
+Changed Resonances to pay for the first four of a chamber; more still happen
+Changed a cleared chamber to be safe: meteors, burning ground, health decay and herds stop while you choose a rift
+Fixed "Enemies cast poison" never poisoning anyone; it deals 2% of your health a second for 5 seconds
+Fixed a Rimeseal, Faultseal or Tideseal Key used at a rift opening the stratum's map instead of its own
+Fixed the achievements for Abyss depth 10, 25, 50 and 100 filling their bar and never unlocking
+
+# Ysgrath
+> An outer god in a bone pit outside the tower. The pit is in the room where Orrin's passage sets you down, marked on your minimap.
+Added Ysgrath, a raid boss for a party of up to 4 with one tank, from level 1000; no Dungeon Charge and no lockout
+Added his eyes: a shut eye cannot be hurt, an open one can, and it sees you; take turns in his beam and stand back to back against the Lesser Maws
+Added Unblinking, his legendary card: your auto-attacks become a beam reaching 4 tiles that deals 15% more damage per second on one target, up to 120%
+Added The Shut Eye, his helmet: your eye opens and shuts every 4 seconds; while it is shut, your damage reduction increases by 50-60% and you cannot be healed
+Added The Thin Lid, his ring: when a hit breaks your barrier, the rest of that hit is lost, at most once every 4-6 seconds
+Added clicking a huge monster anywhere on its body, not only on the tile it stands on
+Fixed INVULNERABLE bosses taking damage from Multi Hit, auras and card effects
+
+# New Quests and Places
+> Two new hunting grounds, four quests, four small games and three small places that are not on the minimap.
+Added the ship graveyard to Floor 10: wrecks on a reef with three new monsters to hunt, the Stowcrab, Bellwight and Anchorhand
+Added The Sixth Wreck (Floor 10, level 575, 1-5 players): help Hedda find her ship and face the serpent Lanternjaw; pays 5 levels and the Shellodon mount
+Added the open mine under Sweetwood on Floor 9, with three new monsters to hunt: the Glazed Miner, Sugar Borer and Syrup Drone
+Added The Sugar Mine (Floor 9, level 500, 1-5 players): Foreman Brittle's lift goes down four levels to the beetle Shellac; pays 5 levels and the Mole mount
+Added Small Trouble (Floor 5, level 200, 1-5 players): the Cat Lady's tea shrinks you to the size of a mouse; pays 3 levels and the Batcat mount
+Added The Last Bell (Floor 5): an evening in Haven that starts over until you stop three fires, without any fighting; pays 3 levels and 200 Tower Coins
+Added four Small Games, a few minutes each and without fighting: Snowball Fight (Floor 1), Too Many Cooks (Floor 3), The Dune Race (Floor 4) and Cannon Practice (Floor 7); each pays 50 Tower Coins once
+Added three small places with something to find: a lighthouse on Floor 7, a treehouse on Floor 3 and a buried house on Floor 4
+Improved the Floor 4 desert: ruins, dry riverbeds, camps and old roads across the whole sand part
+Improved World Events: they appear only where you can walk to, the panel sits at the top of the screen and shows one instruction at a time
+Fixed the Scorching Manticore skipping stops of its patrol
+
+# Roshamuul
+> Four areas by level, and you choose how hard it hits you.
+Changed Roshamuul to four areas, picked by your level at the door: 100-199, 200-400, 401-650 and 651+, each with three pack hunters of its own; it requires level 100
+Added Danger, picked at Dravik on the arrival platform: from 0 to 5, monsters hit you up to twice as hard and a kill pays up to 3% of a level instead of 2%
+Added how Danger opens: 60, 90, 120, 150 and 180 kills in a row without dying, each at the danger before it
+Added a refill: your Gloomgild purse gains 4 an hour, online and offline, until it is full
+Changed packs to grow with the crowd: the more players inside, the more packs are out, and they come back out of sight
+Changed the bonus experience of a kill to go to every player who paid its fee, not only the killer
+Changed the Roshamuul Ration to cover the fee of your next 50 kills, up to 150 stacked (was 10 minutes)
+Removed the old Roshamuul area with its Alphas, Betas and the Demon King; Orrin still sells the Shadow Aura
+
+# Weather Lords
+> All four were rebuilt, and they are worth going to together.
+Reworked Tempesta: her wave is a wall of water through the whole room with green lanes to stand in, and she lands in her storms as lightning
+Reworked Solrath: a burning ring closes in on him tile by tile, a shaft of sunlight burns through a player, and each battery feeds him over a cord that breaks when it dies
+Reworked Glacialis: icicles burst from the floor in two crosses, snowballs roll at him and widen his avalanche unless you stand in their way, and shards hunt a player
+Reworked Nebulos: claws close under players, mist swallows the hall but for green clearings, and at 60% and 25% he hides among copies of himself
+Changed their health to follow the players who fight them, not the highest level online
+Changed their hits to a share of your max health: 23% for an auto-attack, 30% and 60% for marked spells
+Added more loot for a crowd: with 10 players who hurt a lord everybody rolls his card, unique, mount and effect once more, with 25 twice more
+Added Weathered: everybody a lord pays gains 20% experience for an hour
+Increased their Master Stat Stones and Master Upgrade Tokens: 35% and 25% at level 600-999; from level 1000 one or two stones always and one or two tokens at 50%
+Removed PvP from the four arenas
+
+# Warfront
+Reworked the Warfront score: boss damage is plunder you carry, shown as a number over your head, and only plunder banked at the war banner ranks you
+Added robbery: a player who knocks you out takes all the plunder you carry
+Added the war banner and first place to the minimap, and a new Warfront panel with banked and carried plunder
+Changed places: half of the ranked players get one, up to five
+Changed parties to arrive together in one entry room, and boss marks to blast around wherever their carrier stands after 3 seconds, sparing the carrier
+Fixed part of your boss damage never scoring
+
+# Cards and Combat
+Added six cards for auto-attack builds: Patchwork from Threadbare, Dead Weight from The Unmoored, Autocast: Third Eye from Ysgrath, and Long Odds, Follow Through and Undiluted as random drops
+Added Open Artery, an epic card: on critical hit, the target bleeds for 34 damage per second for 3 seconds
+Buffed attack speed: Haste 4 / 7 / 10% (was 3 / 5 / 7), stat points 0.35% each (was 0.25) and Swift Hands 2% a node (was 1); Titanforge gives 0.5% damage per 1% attack speed (was 0.6)
+Buffed Crippling Mace to 35-45% more damage to impaired enemies (was 15-25); maces that already dropped keep their roll
+Buffed the lifesteal limit of the Pugilist, Brawler, Monk, Weaponmaster, Brute, Berserker and Duelist to 3% of max health a second (2% for everyone else)
+Changed the Second Keystone Law: each keystone pays its own bill once; the bills are no longer doubled
+Changed Veltharion's Hat: you take 50% less of the damage above 30% of your max health in a single hit; it was a cap
+Changed Blood Mirror to reflect 3 times a second against each enemy; the health it costs stays at 3 times a second
+Changed Rotstride Greaves: your 20 stacks per type are your own, and other wearers no longer push them out
+Changed the Pugilist, Brawler and Monk spells to cast only with fists or a fist weapon
+Changed Might to count your build: cards, Passive Tree and Deed points, gems, jewels, milestones, weapon skill and magic level; the Might Crown needs 4,000 Might (was 2,000)
+Changed Shadow Self to cast a spell that looks like yours, in the element you dealt
+Changed combat auras to show their reach with one wave per tick; all your auras tick together
+Reduced Archmage: it no longer shortens the interval of Autocast Delivery, which already has your cooldown reduction
+Reduced Battle Fervor's heal to once a second
+Reduced Weapon Mastery's axe splash: it no longer takes damage bonuses and a critical hit a second time
+Fixed Volatile Mark's eruption and Overwhelm's splash getting their damage bonuses twice
+Fixed Efficient Toll not lowering the health cost of the Anchor Charm, the Bloodwrought Cleaver and the Blood gem
+Fixed Blackfuse Bandolier switching off effects that wait for an auto-attack to land or crit, such as resonance, Echo Chamber, Wellspring and on-crit cards
+Fixed a spell bound to a delivery becoming castable by hand after about half an hour
+Fixed PvP mode and party protection not holding for damage over time, slows, burns, pets, mana drain and old fields
+Fixed party members hurting each other on PvP ground outside duels and the Colosseum
+Fixed the Multitool doing nothing on dig spots and ore
+Fixed the quickwater vial refusing to be used on a tonic
+
+# Charms
+Buffed unique charm rolls: Crown 50-70 (was 15-25), Arcane 70-95 (was 20-35), Laurels 45-60 (was 20-35), Hero 15-20 (was 3-5), Drowned Coin 60-80 (was 15-25), Seedstone 18-25 (was 10-15), Starlight 11-16 (was 8-12), Pearl 12-18 (was 8-12) and Anchor 6-8 (was 3-5)
+Reduced Frozen Tear to 12-20 (was 15-25)
+Changed Starlight: a frozen enemy cannot move, and cannot be frozen again for 4 seconds (was 6)
+Changed the Charm of the Crown to bank every damage reduction you have
+
+# Build Planner and Inspect
+Added Gear and Gems tabs to the Build Planner: plan a unique or the stat lines of every slot, and the gems of every spell of the planned vocation
+Added posts to shared builds: write The idea, How to play, Gear and What to watch for in Share, and read them in Community
+Added search by effect and stat to the planner's unique picker
+Added "Hide my build from inspect" in Options under Misc: strangers see your name, level, vocation, guild, outfit and Might only; your party still sees everything
+Added Lifesteal, Lifesteal Limit and Manasteal rows to the Skills window
+
+# Interface
+Added an NPC talk window: the NPC's line on a card with its portrait, and the words it understands as buttons
+Added a Daily Reward card at login with the week in one row and Claim on today's tile
+Added spell cards on the action bar: hover a slot for its text, mana, cooldown and level; 49 spells got a description
+Redesigned buttons and tabs in every window
+Redesigned the Events window in three groups, Live Now, Coming Up and Any Time, with real timers and altar progress
+Redesigned the Reputation vendors and the Abyss Merchant in one layout, with faction banners and plain texts
+Redesigned Customise Character and Choose Your Path
+Added a gallery of the guardians to the Archive: black shapes until you record them
+Added floor paintings to the Bestiary, with every monster standing on the ground where it spawns; it opens on your floor
+Added painted pictures for twelve cards and twelve achievements, and 35 wiki banners
+Added wiki articles: The Chain, Going Deeper, Nadir, Ysgrath, Tonic Vials, The Crucible, Guilds, Races, Jewelcrafting and Training
+Changed big bosses to show only the boss bar, without the small name and health bar over the body
+Changed cards over the map to take turns instead of covering each other
+Changed right-click on an NPC to only talk; it no longer attacks the NPC and drops your target
+Removed the white hit flash on creatures
+Fixed the Bestiary staying empty after a reconnect
+Fixed the battle list not working on a character's first login and slowing down with every relog
+Fixed the guild window staying blank in a guild of about 100 members
+Fixed boss titles over Abyss and Trial bosses disappearing
+
+# Server and Client
+> Saving, stability and speed.
+Added autosave: every character is saved about every ten minutes without a pause, and both sides right after a trade, so a crash costs minutes and not your whole session
+Removed the daily "Server is saving game" countdown; nothing was saved by it
+Improved server speed: less work for every monster, every hit and every item on the map, so the server holds more players at once
+Improved status icons on creatures: they are sent together within a moment and cost less in a big fight
+Improved the client's frame rate in crowds
+Fixed Leaderboard tabs and the rarity line of an achievement freezing the game for a moment
+Fixed several ways the server could crash or run out of memory
+Fixed short freezes of the client about every 15 minutes
+Fixed a login or teleport into a full town disconnecting you
+Fixed the client hanging at "Connecting to login server..."
+Fixed the client not starting from a Windows user folder with non-English letters
+Fixed otclient.exe staying open after the window was closed
+Fixed a client crash when a player in the Astral Sovereign or Lord of Death outfit left a fight nearby
+Fixed withdrawn currency dropping on the floor with full bags; it goes to your bags, then your depot
+Changed essences on the ground: they can no longer be dragged
+
 = 0.9.9.9.39 | 2026-12-24
 # Floor 11: Axtralux
 > The Lord of Chaos tore pieces off the other floors, and they fill the dark between the rooms now.

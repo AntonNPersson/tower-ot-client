@@ -1,13 +1,13 @@
 {
-  "version": "0.9.9.9.39",
-  "releaseDate": "2026-12-24",
+  "version": "0.9.9.9.40",
+  "releaseDate": "2026-12-27",
   "downloadUrl": "https://github.com/AntonNPersson/tower-ot-client/releases/download/client/TowerOT.zip",
   "launcherVersion": "1.2.0",
   "launcherUrl": "https://github.com/AntonNPersson/tower-of-redemption-launcher/releases/download/v1.2.0/TowerOTLauncher.1.2.0.exe",
   "changeLog": [
-    "Floor 11 opens up: torn pieces, four new monsters and Threadbare",
-    "The Scales of Seraphim judge Floor 12 every hour",
-    "The Narrows and the Stillhouse, a long quest on Floor 8",
-    "Pick your element: Weapon Brand and Spell Brand"
+    "The Chain: hang up to five Abyss keys and fall through them in one trip",
+    "Nadir, the boss at the end of the chain, and Ysgrath, a raid boss for four",
+    "Four new quests, the ship graveyard on Floor 10 and the mine under Sweetwood",
+    "Roshamuul in four areas with Danger 0 to 5, and all four weather lords rebuilt"
   ]
 }
