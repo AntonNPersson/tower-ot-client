@@ -1,3 +1,7 @@
+= 0.9.9.9.43 | 2026-12-31
+# General
+Fixed the Skills window and the journey tracker rebuilding and jumping around after you enter or leave a dungeon
+
 = 0.9.9.9.42 | 2026-12-31
 # General
 Fixed every dungeon, raid, boss room, Trial, Cursed Portal and Abyss door refusing the 0.9.9.9.41 client as too old
