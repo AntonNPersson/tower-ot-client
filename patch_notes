@@ -1,3 +1,7 @@
+= 0.9.9.9.42 | 2026-12-31
+# General
+Fixed every dungeon, raid, boss room, Trial, Cursed Portal and Abyss door refusing the 0.9.9.9.41 client as too old
+
 = 0.9.9.9.41 | 2026-12-31
 # Dungeon Bosses
 > All five dungeon bosses fight differently. Each has one rule you can read, and a way to make him vulnerable.
