@@ -1,3 +1,91 @@
+= 0.9.9.9.41 | 2026-12-31
+# Dungeon Bosses
+> All five dungeon bosses fight differently. Each has one rule you can read, and a way to make him vulnerable.
+Reworked the Rotten Treeling Elder: he throws lanterns that stand in rot, then hurls himself down a marked band; a lantern in the band bursts under him and he lies vulnerable
+Added a fuse to his lanterns: ten seconds, then they go off on you unless you used them on him
+Reworked the Rotten Treeling Patriarch: at 66% and 33% health he digs in and cannot be hurt, roots sprout around him and heal him; kill them all and he comes out stunned and vulnerable
+Added the Grasp to his fight: a root bursts up under you after 1.2 seconds; step off, or it drags you to him and crushes you unless someone cuts it
+Reworked the Minotaur Archmage: Time Stop is a cast you can break by dealing 3% of his health in 4 seconds, which staggers him
+Added fire that rains under every player while he hovers below 66% health, a second blink below 33%, and a Hunting Flame that walks after one player for 7 seconds
+Reworked the Gem King around crystals: red burns, blue freezes, green heals, and a crystal bursts on everything beside it, him too; use one and it bursts 1.2 seconds later
+Added a second half to his beams: after they strike, everything else around him is struck 1.1 seconds later
+Reworked the Haunting Captain around cursed gold: pick it up and his dead crew hunts you at half speed; burn it at the altar on his beach and he takes 15% more damage for 5 seconds
+Added the Boarding to his fight: packs of ghosts run across the beach from each side behind a red 3x3
+Added drawn effects for all five fights; boss scripts no longer write text in the middle of the screen
+Added eight hard modifiers for the last boss of a Difficulty 5 dungeon, one per run: Rending Claw, Lightning Rod, Void Pylons, Triple Blink, Split Earth, Turning Pylons, Empowered (+30% to everything he does) and Frenzy (casts a third faster below 30% health)
+Added the gold outline to every boss while he is vulnerable, not only his health bar
+Increased dungeon boss health to 80% of the floor boss: Elder 27,000 (was 20,000), Patriarch 54,000 (was 40,000), Archmage 260,000 (was 195,000), Haunting Captain 1,960,000 (was 1,470,000); damage is unchanged
+Fixed effects of a boss fight staying on you after you fell out of his room
+
+# PvP
+> Fights between players last long enough to be fights.
+Changed damage between players to land on a curve: a small amount per second lands whole, the rest is flattened; pets and damage over time are on it too
+Added five PvP stats, shown in a PvP section of the Skills window: PvP Damage, PvP Damage Reduction, Penetration, Barrier Break and Wounding (60% less healing for 6 seconds)
+Added two items at Corvane for honor: Piercer's Brand (+2% Penetration, 75 honor) and Breaker's Brand (+10% Barrier Break, 60 honor)
+Fixed duels and Colosseum matches starting geared players at about a third of their health
+Fixed Corvane asking for gold on top of his honor price
+
+# The Abyss
+Changed the fear curse: enemies no longer fear you; every 1.5 seconds one enemy marks your tile and leaps onto it 0.7 seconds later, and one step avoids it
+Changed the ways on after a cleared chamber to one window with every path side by side, instead of rings on the floor
+Changed a fork before a special key to only show paths that do something for that key
+Added its own place to the card of every stratum and special key
+Fixed Breach halving the hits of a guardian
+Fixed a path being dropped without a word, or the trip ending, when a cleared chamber had too little free floor
+Fixed Nadir's chains disappearing from the screen during his fight
+
+# Quests and NPCs
+Added a Leave button in the top bar of every dungeon, quest, boss room, raid, trial, portal, memory and small game; it says what leaving costs
+Added a step bar at the top of the screen for quests with a step or a clock of their own
+Changed the NPC talk window to show the whole answer at once and to reply after 0.3 seconds; keys 1 to 9 press the answers, and "Chat only" brings the chat tab back
+Changed a lethal hit in a quest's private copy (Small Trouble, Sixth Wreck, Sugar Mine) to walk you out with nothing lost; in the Tenth Well and the submersible death no longer costs items
+Changed entry windows to stay for a minute instead of 15 seconds
+Changed every NPC to talk at the same speed
+Fixed the Quest Log showing the step you are on as completed and hiding its counter in 14 quests
+Fixed event chips growing over the search box and the Extras menu
+Fixed Shellac sticking at 1% health and forgetting its target
+Fixed quest copies giving experience
+
+# Roshamuul and the Void
+Added Nightmare in the Desert, one step above danger 5: hits start at 500% and every kill adds 50% for 20 seconds, up to 1000%; it opens after 250 kills in a row at danger 5 and pays 3.5% of a level per kill
+Increased the packs out in a Roshamuul area to 70 of 100 with up to 10 players (was 40)
+Added Rift Pressure to the void ground outside the tower, and Push Deeper: at 100% you can push up to 25 steps, +25% damage taken each, for a higher bonus shard chance
+Removed the Hollow Ascetic's pull
+
+# Slide Puzzles
+Added eight slide puzzles on Floors 1, 3, 4, 6, 7, 9, 10 and 12, nine in all with Floor 2; each pays 10 to 40 Tower Coins once, and Floor 9 also gives the Candy Jester outfit
+Added the Cold, Padded and Laden Percht Sleigh mounts for solving 3, 6 and 9 puzzles, and the achievement Nine Slides
+
+# General
+Improved server performance: a fighting character costs the server about a quarter less
+Changed dungeons, raids, boss rooms, Trials and the Abyss to run on their own server processes: a door is a short blink, and for half a minute after a server start a door says its rooms are still being prepared
+Added "From character" to the Build Planner: it copies the lines of the gear you wear
+Added a picture for every spell, and a painted set of status icons with a tooltip each
+Changed Auto Target: a monster you pick by hand stays your target until it is cleared, lost or dead
+Changed Spellbook of Lost Souls to cast every X seconds as it says; 0 to 3 random seconds came on top
+Changed Divine Overflow, Lightwell and Overflow Ward to use only the part of a heal that did not fit
+Changed Emberheart Scythe to burn on every hit, spellstrikes included
+Changed a Vocation Change to empty the Rites; the first picks after it are free
+Changed the Custom Spell Reset Scroll to be refused when there is nothing to reset
+Changed card Details to count your aura and autocast power
+Changed Unstable Core to what its text says: 40 stacks and a 5% barrier (was 20 stacks and 25%)
+Changed unique fist weapons to use fist defense, not shield defense
+Increased Cannon Barrage with Splitting Waters and Sailor's Curse: both now do what their text says
+Reduced the relic strikes Witness, Stand, Reckoning, Axe and Refrain and Big-Game Hunter's chain: they took every damage bonus twice
+Changed rarity colours to one set everywhere: cards, the shop, the leaderboard deck and monster titles use the item colours (rare blue, epic purple, legendary orange, unique magenta)
+Changed banners, door popups, the Quest Log and the wiki to show the real game instead of drawings
+Fixed 37 bugs found in a hunt through shops, builds, quests, PvP and the Abyss: full bags eating the part of a stack that did not fit, crafting several taking the materials for what did not fit, a second tome of a known spell setting it back to level 1, first-kill tokens and dungeon shards dropping on a floor you had left, quests that could not be finished (Skull Tokens, the rune scanner, a Vaelis hunt), NPCs that went silent, and several exploits in trades, duels and card upgrades
+Fixed 32 more bugs in quests, unique items and cards: a one-time vendor reward lost to full bags, party members getting no credit in The False Lights and Salt and Memory, Rotstride's slice missing from Multi Hit copies, Beacon of Light never reaching a character again after a death inside its buff, Static Field slowing by 25 points instead of 25%, and a level-up ending a Heartbound bond, a Shapeshift form or Scar Tissue's barrier
+Fixed 53 more bugs in crafting, the Exchange, the guild bank, shops, cards, custom spells and boss fights: Autocast skips spells you cannot cast yet, the Submersible pays for a full dive, and a Prism no longer deletes a rolled line of a +0 unique
+Fixed Volatile Mark and Overwhelm critting twice on the same damage
+Fixed a relog halving a running Speed Scroll
+Fixed a server crash when selling part of a stack out of the depot inbox on the Exchange
+Fixed the Glacier Shard Charm's shatter never hitting anybody
+Fixed a bank transfer to another character losing or doubling the gold when the server stopped right after it
+Fixed some rooms of the Cursed Portal and the Trials refusing a logout
+Fixed the present event spawning four times as often as it should
+Fixed several rare server crashes
+
 = 0.9.9.9.40 | 2026-12-27
 # The Abyss: The Chain and Nadir
 > Hang your keys in an order and fall through them in one trip. Something holds the other end of the chain.

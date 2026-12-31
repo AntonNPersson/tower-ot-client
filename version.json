@@ -1,13 +1,13 @@
 {
-  "version": "0.9.9.9.40",
-  "releaseDate": "2026-12-27",
+  "version": "0.9.9.9.41",
+  "releaseDate": "2026-12-31",
   "downloadUrl": "https://github.com/AntonNPersson/tower-ot-client/releases/download/client/TowerOT.zip",
   "launcherVersion": "1.2.0",
   "launcherUrl": "https://github.com/AntonNPersson/tower-of-redemption-launcher/releases/download/v1.2.0/TowerOTLauncher.1.2.0.exe",
   "changeLog": [
-    "The Chain: hang up to five Abyss keys and fall through them in one trip",
-    "Nadir, the boss at the end of the chain, and Ysgrath, a raid boss for four",
-    "Four new quests, the ship graveyard on Floor 10 and the mine under Sweetwood",
-    "Roshamuul in four areas with Danger 0 to 5, and all four weather lords rebuilt"
+    "All five dungeon bosses reworked, with drawn effects and eight hard modifiers on Difficulty 5",
+    "PvP: damage between players lands on a curve, and five PvP stats in the Skills window",
+    "The Abyss: enemies leap instead of fearing you, and the ways on are one window",
+    "Eight new slide puzzles, a Leave button everywhere, and 37 bugs fixed"
   ]
 }
